@@ -56,6 +56,7 @@ strong { color: var(--ink); font-weight: 600; }
     font-size: 2.5rem; line-height: 1.05; letter-spacing: -0.02em;
 }
 .tagline { margin-top: 18px; font-size: 1rem; color: var(--body); max-width: 280px; }
+.tagline-focus { font-size: 1.2rem; font-weight: 700; color: var(--ink); }
 
 .side-nav { margin-top: 40px; }
 .side-nav ul { list-style: none; }

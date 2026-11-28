@@ -1,31 +1,29 @@
 # Mohamed Alhaskir
 
-> Mohamed Alhaskir is a Syrian-German AI researcher and PhD candidate at the Institute of Medical Informatics, RWTH Aachen University (Aachen, Germany), working on trustworthy AI in medicine. His research covers the clinical evaluation of medical AI, multimodal AI and large language models in healthcare, deep learning for physiological time series (wearable ECG), predictive modeling with routine hospital data, and the rigorous, reproducible evaluation of machine learning systems.
+> Mohamed Alhaskir is an AI researcher and PhD candidate at the Institute of Medical Informatics, RWTH Aachen University, working on the development, deployment, and evaluation of trustworthy AI in medicine. His projects include patient-flow prediction for deployment in routine hospital care, wearable ECG seizure detection, and LLM-based feedback for medical simulation training.
 
 ## About
 
 - **Name:** Mohamed Alhaskir
 - **Role:** AI Researcher and PhD Candidate in Medical AI
-- **Focus:** Trustworthy AI in medicine, AI in healthcare, multimodal AI, clinical evaluation of machine learning, research engineering
+- **Focus:** Trustworthy AI in medicine
 - **Affiliation:** Institute of Medical Informatics, RWTH Aachen University, Aachen, Germany
-- **Nationality:** Syrian-German
 - **Website:** https://mohamed-alhaskir.github.io/
 - **Email:** malhaskir@ukaachen.de
 
 ## Research focus
 
-- Trustworthy AI in medicine: subject-independent validation, multicenter clinical evaluation, data-quality assessment, and reproducibility of medical AI systems
+- Trustworthy AI in medicine: subject-independent validation, multicenter clinical evaluation, comparison against human assessments, and data-quality assessment
 - Multimodal AI systems combining speech recognition, computer vision, and large language models
 - Deep learning and signal processing for physiological time series (wearable ECG)
-- Model evaluation: subject-wise validation, comparison against human assessments, data-quality assessment
-- Reproducible ML experimentation and research engineering
 - Predictive modeling with routine hospital data (ongoing research)
+- Research engineering for reproducible ML experimentation
 
 ## Selected projects
 
+- FORECAST (ongoing research): foundation models for inpatient ward admission, length of stay, and emergency department crowding from routine emergency department data
 - HaMoJo: end-to-end LLM and computer vision pipeline (locally hosted LLMs, MediaPipe, speech recognition, speaker diarization) that generates structured feedback from recordings of medical students' simulation training: https://github.com/Mohamed-Alhaskir/HaMoJo
 - MoniPy: deep learning pipeline for wearable ECG seizure detection, evaluated with leave-one-patient-out validation in a three-center clinical study: https://github.com/rwth-imi/monipy
-- FORECAST (ongoing research): foundation models for inpatient ward admission, length of stay, and emergency department crowding from routine emergency department data
 
 ## Selected publications
 
