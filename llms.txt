@@ -1,12 +1,12 @@
 # Mohamed Alhaskir
 
-> Mohamed Alhaskir is a Syrian-German machine learning researcher and PhD candidate at RWTH Aachen University (Aachen, Germany). His research covers multimodal AI, deep learning for physiological time series, predictive modeling, and the rigorous, reproducible evaluation of machine learning systems.
+> Mohamed Alhaskir is a Syrian-German AI researcher and PhD candidate at the Institute of Medical Informatics, RWTH Aachen University (Aachen, Germany), working on trustworthy AI in medicine. His research covers the clinical evaluation of medical AI, multimodal AI and large language models in healthcare, deep learning for physiological time series (wearable ECG), predictive modeling with routine hospital data, and the rigorous, reproducible evaluation of machine learning systems.
 
 ## About
 
 - **Name:** Mohamed Alhaskir
-- **Role:** Machine Learning Researcher and PhD Candidate
-- **Focus:** Multimodal AI, research engineering, trustworthy machine learning
+- **Role:** AI Researcher and PhD Candidate in Medical AI
+- **Focus:** Trustworthy AI in medicine, AI in healthcare, multimodal AI, clinical evaluation of machine learning, research engineering
 - **Affiliation:** Institute of Medical Informatics, RWTH Aachen University, Aachen, Germany
 - **Nationality:** Syrian-German
 - **Website:** https://mohamed-alhaskir.github.io/
@@ -14,6 +14,7 @@
 
 ## Research focus
 
+- Trustworthy AI in medicine: subject-independent validation, multicenter clinical evaluation, data-quality assessment, and reproducibility of medical AI systems
 - Multimodal AI systems combining speech recognition, computer vision, and large language models
 - Deep learning and signal processing for physiological time series (wearable ECG)
 - Model evaluation: subject-wise validation, comparison against human assessments, data-quality assessment
