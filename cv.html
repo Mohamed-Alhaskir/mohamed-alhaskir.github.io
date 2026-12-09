@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Mohamed Alhaskir – CV</title>
+<!--
+  Source of CV_alhaskir.pdf. To rebuild the PDF, run from the repo root:
+  google-chrome --headless --no-pdf-header-footer --print-to-pdf=CV_alhaskir.pdf "file://$PWD/cv.html"
+-->
+<style>
+  @page { size: A4; margin: 16.5mm 17mm 16mm 20mm; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0;
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.4;
+    color: #111;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  /* Header */
+  h1 { font-size: 30pt; line-height: 1; margin: 0; }
+  .subtitle { font-size: 12pt; margin: 0; }
+  .subtitle .sep { padding: 0 6pt; }
+  .summary { margin: 0; }
+  .contact { font-size: 8.5pt; line-height: 1.7; margin: 7pt 0 0; }
+  .sep { padding: 0 5pt; }
+
+  /* Sections */
+  h2 {
+    font-size: 10.5pt;
+    text-transform: uppercase;
+    margin: 13pt 0 7pt;
+    padding-bottom: 6pt;
+    border-bottom: 1px solid #999;
+    break-after: avoid;
+  }
+  h3 { font-size: 9.5pt; margin: 8pt 0 2pt; break-after: avoid; }
+  h2 + h3 { margin-top: 0; }
+  .page-break { break-before: page; }
+  .page-break h2, h2.page-break { margin-top: 0; }
+
+  /* Education / experience entries */
+  .entry { margin-top: 7pt; }
+  h2 + .entry { margin-top: 0; }
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12pt;
+    font-size: 10.5pt;
+    break-after: avoid;
+  }
+  .org { margin-left: 3pt; }
+  .date { white-space: nowrap; font-size: 9.6pt; }
+  .sub { font-size: 8.5pt; font-style: italic; margin: 1pt 0 0; }
+  .dot { margin: 0 3pt; }
+  .project { margin-top: 6pt; break-inside: avoid; }
+  .project-head { margin: 0; }
+  ul { margin: 2pt 0 0; padding-left: 22pt; }
+  li { margin: 1.5pt 0; }
+
+  /* Publications */
+  .pub { margin: 0 0 5pt; break-inside: avoid; }
+
+  /* Skills */
+  table { border-collapse: collapse; width: 100%; }
+  td { vertical-align: top; padding: 2.5pt 0; }
+  td:first-child { width: 45mm; font-weight: bold; }
+
+  /* Awards */
+  .award { margin: 0; }
+  .muted { color: #777; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Mohamed Alhaskir</h1>
+  <p class="subtitle">AI Researcher<span class="sep">|</span>Trustworthy AI in Medicine</p>
+  <p class="summary">AI researcher and PhD candidate at the Institute of Medical Informatics, RWTH Aachen University, working on the development, deployment, and evaluation of trustworthy AI in medicine. Projects include patient-flow prediction for deployment in routine hospital care, wearable ECG seizure detection, and LLM-based feedback for medical simulation training.</p>
+  <p class="contact">
+    <a href="mailto:malhaskir@ukaachen.de">malhaskir@ukaachen.de</a><span class="sep">|</span><a href="mailto:mouhamadhas9@gmail.com">mouhamadhas9@gmail.com</a><br>
+    <a href="https://mohamed-alhaskir.github.io/">Website</a><span class="sep">|</span><a href="https://github.com/Mohamed-Alhaskir">GitHub</a><span class="sep">|</span><a href="https://www.linkedin.com/in/mohamed-alhaskir">LinkedIn</a><span class="sep">|</span><a href="https://scholar.google.com/citations?user=ntHtVD8AAAAJ">Google Scholar</a>
+  </p>
+</header>
+
+<h2>Research &amp; Engineering Experience</h2>
+
+<div class="entry">
+  <div class="entry-head"><span><b>PhD Researcher</b>,<span class="org">Institute of Medical Informatics, RWTH Aachen University</span></span><span class="date">2022 – Present</span></div>
+  <p class="sub">Aachen, Germany</p>
+
+  <div class="project">
+    <p class="project-head"><b>FORECAST: Foundation Models for Hospital Patient Flow Prediction</b> (ongoing research)</p>
+    <ul>
+      <li>Applying foundation models to routine emergency department data to predict inpatient ward admission and subsequent length of stay, alongside research into emergency department crowding prediction.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <p class="project-head"><b>HaMoJo: LLM and Computer Vision System for Structured Feedback</b><span class="sep">|</span><a href="https://github.com/Mohamed-Alhaskir/HaMoJo">GitHub</a></p>
+    <ul>
+      <li>Developed an end-to-end research pipeline that integrates speech recognition, speaker diarization, computer vision, and locally hosted LLMs to generate structured feedback from recordings of medical students' simulation training. The system includes rubric-based scoring, programmatic validation, and reproducibility controls.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <p class="project-head"><b>MoniPy: Deep Learning for Reliable Seizure Detection Using Wearable ECG</b><span class="sep">|</span><a href="https://github.com/rwth-imi/monipy">GitHub</a></p>
+    <ul>
+      <li>Developed a wearable ECG seizure-detection pipeline combining physiological signal processing, automated data-quality assessment, and deep learning. Evaluated using subject-independent validation in a multicenter clinical study, with an emphasis on signal quality, model reliability, and generalization across patients.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><span><b>Master's Researcher</b>,<span class="org">Forschungszentrum Jülich (IBI-3)</span></span><span class="date">2021 – 2022</span></div>
+  <ul>
+    <li>Master's thesis on spike-waveform variability in 3D microelectrode array recordings of neuronal cultures; developed signal-processing algorithms and optimized the SpyKING CIRCUS spike-sorting pipeline.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><span><b>Research Internships</b>,<span class="org">Charité Berlin and RWTH Aachen</span></span><span class="date">2020 – 2021</span></div>
+  <ul>
+    <li>Charité Berlin, AG Klinische Neurotechnologie: signal-acquisition and decoding algorithms for an OPM-MEG-based brain-computer interface.</li>
+    <li>RWTH Aachen, Molecular &amp; Systemic Neurophysiology: classification algorithms for neural decoding of wide-field calcium-imaging data.</li>
+  </ul>
+</div>
+
+<h2>Technical Skills</h2>
+
+<table>
+  <tr><td>Programming</td><td>Python, SQL, Bash, MATLAB</td></tr>
+  <tr><td>Machine Learning</td><td>PyTorch, TensorFlow/Keras, scikit-learn, Hugging Face Transformers, LoRA fine-tuning</td></tr>
+  <tr><td>LLMs &amp; Multimodal AI</td><td>vLLM, llama.cpp, Whisper, speaker diarization, MediaPipe, OpenCV</td></tr>
+  <tr><td>ML Evaluation</td><td>Model performance evaluation, reproducible experimentation, data-quality assessment</td></tr>
+  <tr><td>ML Engineering</td><td>Git, pytest, Docker, MLflow, Weights &amp; Biases, FastAPI</td></tr>
+  <tr><td>Computing</td><td>Slurm, HPC environments, GPU-based experimentation</td></tr>
+  <tr><td>Data &amp; Statistics</td><td>pandas, NumPy, SciPy, statsmodels, SQLAlchemy/MySQL</td></tr>
+  <tr><td>Languages</td><td>Arabic (native), German (C2), English (C1)</td></tr>
+</table>
+
+<h2 class="page-break">Publications</h2>
+
+<h3>Under Review</h3>
+<p class="pub"><b>Alhaskir, M.</b>, et al. <i>Trustworthy Artificial Intelligence: Seizure Detection by Wearables Following International Consensus Guidelines.</i> 2026.</p>
+
+<h3>Journal Articles and Preprints</h3>
+<p class="pub"><b>Alhaskir, M.</b>, et al. <i>Automated Feedback Generation in Paediatric Simulation Training: A Prospective Validation of AI-Generated Structured Feedback Reports.</i> npj Digital Medicine, in press.</p>
+<p class="pub">Tayebi Arasteh, S., Farajiamiri, M., Lotfinia, M., Hinrichs-Puladi, B., Bienzeisler, J., <b>Alhaskir, M.</b>, et al. <i>The Role of Self-Supervised Pretraining in Differentially Private Medical Image Analysis.</i> Communications AI &amp; Computing, in press. Preprint: arXiv:2601.19618.</p>
+<p class="pub"><b>Alhaskir, M.</b>, et al. <i>Reliable Detection of Focal Onset Impaired Awareness Seizures in Patients with Epilepsy Using Wearable ECG: Development and Validation Study.</i> Computer Methods and Programs in Biomedicine, 279, 109295, 2026.</p>
+<p class="pub">Bienzeisler, J., Hertwig, M. K., Heidemeyer, H., <b>Alhaskir, M.</b>, et al. <i>Trans-Sectoral Patient Pathways in Urgent and Emergency Care (TRANSPARENT Study): Protocol for a Prospective, Mixed-Methods Study in Germany.</i> BMJ Open, 16(2), e114590, 2026.</p>
+
+<h3>Conference Papers</h3>
+<p class="pub"><b>Alhaskir, M.</b>, et al. <i>Feasibility of LLM-Assisted Communication Feedback in Simulation-Based Medical Education: A Pilot Study.</i> Studies in Health Technology and Informatics, 336, 2140–2144, 2026.</p>
+<p class="pub">Bienzeisler, J., Heidemeyer, H., Röhrig, R., Kombeiz, A., <b>Alhaskir, M.</b>, et al. <i>A Regional Data Space for Urgent and Emergency Care in Germany.</i> Studies in Health Technology and Informatics, 336, 1167–1171, 2026.</p>
+<p class="pub">Bienzeisler, J., Hoy, W., Kombeiz, A., <b>Alhaskir, M.</b>, et al. <i>Beating the Clock: A Prediction Model for Timely Care in Emergency Departments.</i> Studies in Health Technology and Informatics, 316, 1657–1658, 2024.</p>
+<p class="pub"><b>Alhaskir, M.</b>, et al. <i>ECG Matching: An Approach to Synchronize ECG Datasets for Data Quality Comparisons.</i> Studies in Health Technology and Informatics, 307, 225–232, 2023.</p>
+<p class="pub"><b>Alhaskir, M.</b>, et al. <i>Spectral Fusion of Heartbeat and Accelerometer Data for Estimation of Breathing Rate in Wearable Patches.</i> Studies in Health Technology and Informatics, 302, 1025–1026, 2023.</p>
+
+<h2>Education</h2>
+
+<div class="entry">
+  <div class="entry-head"><span><b>PhD, Medical AI</b>,<span class="org">RWTH Aachen University</span></span><span class="date">2022 – 2027 (expected)</span></div>
+  <p class="sub">Institute of Medical Informatics<span class="dot">·</span>Aachen, Germany</p>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><span><b>MSc, Biological Information Processing</b>,<span class="org">RWTH Aachen University</span></span><span class="date">2019 – 2022</span></div>
+  <p class="sub">Focus: Biophysics and Computational Neuroscience<span class="dot">·</span>Aachen, Germany</p>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><span><b>BSc, Biological Information Processing</b>,<span class="org">RWTH Aachen University</span></span><span class="date">2016 – 2019</span></div>
+  <p class="sub">Aachen, Germany</p>
+</div>
+
+<h2>Awards &amp; Leadership</h2>
+
+<p class="award">DAAD Prize for Outstanding International Students, RWTH Aachen, 2021</p>
+<p class="award"><b>Co-Founder, NeuroTX Aachen e.V., 2020–2022</b></p>
+<p class="award muted">Developed a brain-computer interface prototype for electric wheelchair control; project funded by the RWTH Aachen Collective Incubator.</p>
+
+</body>
+</html>
